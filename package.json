@@ -26,12 +26,18 @@
     "@angular/forms": "22.2.5",
     "@angular/platform-browser": "22.2.5",
     "@angular/router": "22.2.5",
+    "@capacitor/android": "^8.6.2",
     "@capacitor/app": "8.1.2",
+    "@capacitor/camera": "^8.2.6",
     "@capacitor/core": "8.6.2",
+    "@capacitor/filesystem": "^8.1.5",
     "@capacitor/haptics": "8.0.2",
     "@capacitor/keyboard": "8.0.6",
     "@capacitor/status-bar": "8.0.4",
+    "@fontsource-variable/nunito": "^5.3.0",
     "@ionic/angular": "^9.0.0",
+    "@ionic/pwa-elements": "^3.4.0",
+    "firebase": "^12.19.0",
     "ionicons": "^8.1.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
@@ -41,6 +47,7 @@
     "@angular/cli": "22.2.6",
     "@angular/compiler-cli": "22.2.5",
     "@angular/language-service": "22.2.5",
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "8.6.2",
     "@ionic/angular-toolkit": "^13.0.0",
     "@ionic/eslint-config": "^0.5.0",
@@ -55,6 +62,5 @@
     "typescript-eslint": "^8.61.0",
     "vitest": "^5.1.0"
   },
-  "prettier": "@ionic/prettier-config",
   "description": "An Ionic project"
 }
